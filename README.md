@@ -1,15 +1,18 @@
 # Basant Habib
 
-Backend Developer · PHP · Laravel · REST APIs
+Backend Developer · PHP · Laravel · TypeScript/Node · REST APIs
 
-I build Laravel APIs for marketplaces, e-commerce, and food delivery: access control, payments, queues, and notifications.
+I build production APIs for clinic SaaS, marketplaces, e-commerce, and food delivery: access control, payments, queues, realtime sync, and admin dashboards.
+
+**CV:** [Basant_Habib_Backend_Developer.pdf](./Basant_Habib_Backend_Developer.pdf)
 
 ## Production work
 
 Client projects stay in private repositories.
 
+- **Clinivo** — multi-tenant clinic SaaS for Syria and Jordan: booking, queue, EMR, prescriptions, patient app, doctor directory (TypeScript, Fastify, PostgreSQL).
+- **Dw2ni** — live food-delivery platform ([dw2ni.com](https://dw2ni.com)): customers, restaurants, drivers, and admin; NestJS for realtime updates.
 - **Bindo / Dalilo** — multi-vendor classifieds marketplace: adverts, auctions, wallets, subscriptions, and four payment gateways.
-- **Dw2ni** — food-delivery API for customers, restaurants, drivers, and admin, synced with a NestJS service for realtime updates.
 - **UrWaters, Shageel, and store APIs** — ordering, services, and e-commerce backends.
 
 ## Public projects
